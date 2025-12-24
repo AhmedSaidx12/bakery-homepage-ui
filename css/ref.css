@@ -1,0 +1,1013 @@
+#hh{
+    /* use (border)for make frame : wight , color , style */
+    border: 4px red solid;
+    /* use (background-color) for coloring background */
+    background-color: aqua;
+    /* use (width) for control width */
+    width: 200px;
+    /* use (margin) for control margin */
+    margin: auto;
+    /* use (border-radius) for make edg */
+    border-radius: 50px;
+    /* use (text-decoration) for make line and control to directions and color and style  */
+    text-decoration-line : underline overline ;
+    text-decoration-color: blue;
+    text-decoration-style: wavy;
+    /* use (text-align) for control to any positions  */
+    text-align: center;
+}
+/* phonse */
+@media screen and (max-width :600px){
+    body{
+        background-color: aqua;
+    }
+}
+/* tablet */
+@media ( min-width:768px) and ( max-width:800px ){
+    body{
+        background-color: rgb(255, 0, 140);
+    }
+}
+@media print{
+    #lg{
+        background-color: rgb(38, 0, 255);
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.parent{
+    background-color: yellow;
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    /* flex-flow == direction wrap */
+    flex-flow: row wrap;
+    justify-content: space-around ;
+    align-items: ;
+    
+}
+.par{
+    background-color: red;
+    padding: 10px;
+   
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(100px,auto))  ;
+    row-gap: 20px;
+    column-gap: 20px;
+    /* (gap) for make space in row and col : row column */
+    gap: 20px  20px;
+    
+    
+
+}
+.par div{
+    background-color: gold;
+
+}
+.par1{
+    background-color: red;
+    padding: 10px;
+    height: 400px;
+    display: grid;
+    grid-template-columns: repeat(4,auto)  ;
+    gap: 10px  ;
+    justify-content: space-evenly ;
+    align-content: space-between;
+    
+    
+
+}
+.par1 div{
+    background-color: gold;
+
+}
+.par2{
+    background-color: red;
+    padding: 10px;
+    height: 400px;
+    display: grid;
+    grid-template-columns: repeat(4,auto)  ;
+    gap: 10px  ;
+    
+    
+    
+
+}
+.par2 div{
+    background-color: gold;
+
+}
+.par2 .item1{
+    background-color: blue;
+    grid-column: 1/-1;
+}
+.par2 .item2{
+    background-color: aqua;
+    grid-column: 1/3 ;
+}
+.par2 .item5{
+    background-color: blueviolet;
+    grid-row:3/6 ;
+}
+.par3{
+    background-color: red;
+    padding: 10px;
+    height: 400px;
+    display: grid;
+    grid-template-columns: repeat(4,auto)  ;
+    gap: 10px  ;
+    
+    
+    
+
+}
+.par3 div{
+    background-color: gold;
+
+}
+.par3 .item1{
+    background-color: blue;
+    grid-column: 1/3;
+    grid-row: 1/3;
+}
+.par3 .item2{
+    background-color: aqua;
+    
+}
+.par3 .item5{
+    background-color: blueviolet;
+    
+}
+.par4{
+    background-color: red;
+    padding: 10px;
+    display: grid;
+    grid-template-columns: repeat(3,auto)  ;
+    grid-template-rows: repeat(4,100px)  ;
+    gap: 10px  ;
+    
+    
+    
+
+}
+.par4 div{
+    background-color: gold;
+
+}
+.par4 .item1{
+    background-color: blue;
+    grid-column: 1/4;
+    
+    
+}
+.par4 .item2{
+    background-color: rgb(86, 88, 199);
+    grid-row: 2/4;
+    
+    
+}
+.par4 .item3{
+    background-color: blueviolet;
+    grid-row: 2/4;
+}
+.par4 .item4{
+    background-color: rgb(97, 97, 218);
+    grid-row: 2/4;
+
+    
+}
+.par4 .item5{
+    background-color: blue;
+    grid-column: 1/4;
+
+        
+}
+.par5{
+    background-color: red;
+    padding: 10px;
+    display: grid;
+    grid-template-columns: repeat(3,auto)  ;
+    grid-template-rows: repeat(4,100px)  ;
+    gap: 10px  ;
+    grid-template-areas: 
+    "head head head"
+    "nav main sidebar"
+    "nav main sidebar"
+    "foot foot foot"
+    ;
+}
+.par5 div{
+    background-color: gold;
+
+}
+.par5 .item1{
+    
+    grid-area: head;
+    
+    
+}
+.par5 .item2{
+    
+    grid-area: nav;
+    
+    
+}
+.par5 .item3{
+    
+     
+     grid-area: main;
+}
+.par5 .item4{
+    
+    grid-area: sidebar;
+
+    
+}
+.par5 .item5{
+    
+    
+    grid-area: foot;
+        
+}
+.parent div{
+    padding: 10px;
+    margin: 10px;
+}
+.parent .item1{
+    background-color: green;
+    order: 1;
+}
+.parent .item2{
+    background-color: red;
+    order: 2;
+}
+.parent .item3{
+    background-color: blue;
+    order: 3;
+}
+.parent .item4{
+    background-color: violet;
+}
+.parents{
+    background-color: yellow;
+    padding: 10px;
+    height: 500px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    
+}
+.parents div{
+    padding: 10px;
+    margin: 10px;
+}
+.parents .item1{
+    background-color: green;
+    align-self: center;
+}
+.parents .item2{
+    background-color: red;
+    align-self: flex-start;
+}
+.parents .item3{
+    background-color: blue;
+}
+.parents .item4{
+    background-color: violet;
+}
+.parents1{
+    background-color: yellow;
+    padding: 10px;
+    height: 500px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    
+}
+.parents1 div{
+    padding: 10px;
+    margin: 10px;
+    
+}
+.parents1 .item1{
+    background-color: green;
+    
+}
+.parents1 .item2{
+    background-color: red;
+    flex-grow: 2;
+}
+.parents1 .item3{
+    background-color: blue;
+    flex-grow: 1;
+}
+.parents1 .item4{
+    background-color: violet;
+    flex-grow: 1;
+}
+.parents2{
+    background-color: yellow;
+    padding: 10px;
+    height: 500px;
+    display: flex;
+    
+    
+}
+.parents2 div{
+    padding: 10px;
+    margin: 10px;
+    width: 150px;
+}
+.parents2 .item1{
+    background-color: green;
+    flex-shrink: 0;
+}
+.parents2 .item2{
+    background-color: red;
+    flex-shrink: 2;
+}
+.parents2 .item3{
+    background-color: blue;
+    flex-shrink: 5;
+}
+.parents2 .item4{
+    background-color: violet;
+}
+.parents3{
+    background-color: yellow;
+    padding: 10px;
+    height: 500px;
+    display: flex;
+    gap: 30px;
+    
+    
+}
+.parents3 div{
+    padding: 10px;
+    margin: 10px;
+}
+.parents3 .item1{
+    background-color: green;
+    flex-basis: 200PX;
+  
+}
+.parents3 .item2{
+    background-color: red;
+    
+}
+.parents3  .item3{
+    background-color: blue;
+}
+.parents3 .item4{
+    background-color: violet;
+    /* flex : grow shrink basis */
+    flex: ;
+}
+/* 
+hide = visibility
+delete = display: none
+transparency = opacity
+ */
+.kat{
+    background-color: red;
+    display: none;
+
+    
+}
+.kan{
+    background-color: blue;
+    visibility: hidden;
+}
+.kab{
+    background-color: rgb(255, 0, 200);
+    opacity: 0.5;
+    
+}
+.ani{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+    animation-name: ani;
+    animation-duration: 5s;
+    animation-delay: 2s;
+}   
+@keyframes ani {
+    0%{
+        background-color: red;
+        width: 0;
+    }
+    50%{
+        background-color: green;
+    }
+    100%{
+        background-color: blue;
+        width: 100%;
+
+    }
+
+}
+.ant{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+    border-radius: 20px;
+    animation-name: ant;
+    animation-duration: 3s;
+    animation-delay: 0;
+    animation-iteration-count: infinite;
+    animation-direction: alternate-reverse ;
+    animation-timing-function: linear;
+    animation-fill-mode: both ;
+    /* use (animation) for make animation: name duration timing-function delay iteration-count direction fill-mod play-state */
+    animation: ant 3s  linear 1s infinite alternate-reverse both running;
+    
+}  
+.ant:hover{
+    animation-play-state: paused;
+    cursor: pointer;
+} 
+@keyframes ant {
+    0%{
+        translate: 0 0;
+        background-color: yellow;
+        rotate: 0deg;
+    }
+    25%{
+        translate: 0 500px;
+        background-color: green;
+        rotate: 90deg;
+    }
+    50%{
+        translate: 600px 500px;
+        background-color: blue;
+        rotate: 180deg;
+
+    }
+    75%{
+        translate: 600px 0;
+        background-color: black;
+        rotate: 270deg;
+    }
+    100%{
+        translate: 0 0;
+        background-color: blueviolet;
+        rotate: 360deg;
+    }
+
+}
+/* 
+translate == move (x,y)
+scale == zoom in or zoom out (x,y)
+rotate == rotate (x,y)
+skew == skew (x,y)
+matrix (scalex, skewy , skewx,scaley, translatex,translatey)
+*/
+#ahm{
+     height: 80px;
+     width: 80px;
+     background-color: yellow;
+     transform: scalex(2);
+}
+#ahd{
+     height: 30px;
+     width: 80px;
+     background-color: rgb(0, 0, 0);
+     color: white;
+     /* use (transition) for make min animation : property  duration  timing-function  delay
+     timing-function: like 
+     ease -> slow start then fast then end slow
+     linear -> speed from start to end
+     ease-in -> slow start
+     ease-out -> slow end
+     ease-in-out -> slow start and end
+     steps -> for steps
+     cubic-bezier(n,n,n,n) ->
+     */
+     transition-property: ;
+     transition-duration: ;
+     transition-timing-function: ;
+     transition-delay: ;
+     transition: all 2s  ease 1s;
+}
+#ahd:hover{
+    width: 100%;
+    height: 200px;
+    background-color: aqua;
+    color: blueviolet;
+    font-size: 30px;
+}
+#ahc{
+     height: 80px;
+     width: 80px;
+     background-color: yellow;
+     rotate: 30deg;
+}
+#ahk{
+     height: 80px;
+     width: 80px;
+     background-color: yellow;
+     transform: skew(10deg,20deg);
+}
+#ahl{
+     height: 80px;
+     width: 80px;
+     background-color: yellow;
+     translate: 100px 100px;
+}
+#ah6{
+     height: 80px;
+     width: 80px;
+     background-color: yellow;
+     transform: matrix(-1,1.6,1.4,2,100,100);
+}
+#ah5{
+     height: 80px;
+     width: 80px;
+     background-color: yellow;
+     scale: 1.5;
+}
+/* 
+attr selectors
+1-[attr]
+2-element[attr]
+3-[attr="value"]
+4-element [attr="value"]
+5-[attr ^="value"] start with
+6-[attr $="value"] end with
+7-[attr *="value"] containing a specified value
+8-[attr ~="value"] containing a specified word
+9-[attr ="value" i] case sensitive
+*/
+[placeholder]{
+    background-color: aqua;
+}
+ input[type="text"]{
+   
+}
+#h1hh ~ p{
+    color: blue;
+    display: inline;
+}
+/* 
+pseudo classes:
+:checked -> order to checked box
+:valid -> order to true thing in input
+:invalid -> order to false thing in input
+:required -> order to required input
+:disabled -> order to disabled input
+:enabled -> order to disabled input
+:focus -> order to focus input 
+:hover -> order to touch thing
+:active -> order to click thing
+:link -> order to donot clicked link
+:visited -> order to clicked link
+*/
+/* 
+pseudo elements:
+::before -> for write anything before content
+::after -> for write anything after content
+::selection -> order to selection
+::first-letter -> order to first letter 
+::first-line -> order to first line 
+*/
+#olo::before{
+    content:' ' ;
+    background-color: blueviolet;
+    height: 30px;
+    width: 30px;
+    position: absolute;
+    right: 0;
+
+}
+#olo::after{
+    content:'Alshp7' ;
+}
+#olo::selection{
+    color: blueviolet;
+}
+#olo::first-letter{
+    color: brown;
+}
+#olo::first-line{
+    color: aqua;
+    
+}
+#olo{
+    color: black;
+    font-size: 30px;
+
+}
+#l5:checked{
+position: absolute;
+right: 0;
+}
+
+#l4:invalid{
+    background-color: rgba(255, 0, 0, 0.342);
+}
+#l4:valid{
+    background-color: rgba(0, 128, 0, 0.404);
+}
+#l4:required{
+    
+}
+#l4:disabled{
+    background-color: aquamarine;
+}
+#l4:enabled{
+   
+}
+#l4:focus{
+    
+    outline: none;
+}
+#d5d{
+    height: 100px;
+    width: 200px;
+    background-color: black;
+    background-size: contain;
+
+}
+#d6d{
+    height: 100px;
+    width: 200px;
+    background-color: black;
+    background-size: contain;
+
+}
+#d6d:hover{
+    background-image: url(ALSHP7.png);
+}
+#d5d:active{
+    background-color: aqua;
+}
+#hv{
+    border: 2px red solid;
+    background-color: aqua;
+    text-align: right;
+    /* use (direction) for directions to write */
+    direction: rtl;
+    text-decoration: underline darkmagenta wavy;
+}
+a{
+    text-decoration: none;
+    color: brown;
+    font-size: 30px;
+}
+a:link{
+    color: brown;
+}
+a:visited{
+    color: rgb(0, 255, 76);
+}
+#ht{
+    border: 2px red solid;
+    background-color: aqua;
+    /* use (text-transform) for control letters */
+    text-transform: uppercase ;
+    /* use (<text-shadow> : w h blur color ) for make shadow to text */
+    text-shadow: 40px 20px 3px red;
+}
+#h1h{
+    border: 2px red solid;
+    background-color: aqua;
+    width: fit-content;
+    height: 100%;
+}
+#h9h{
+    border: 2px red solid;
+    background-color: aqua;
+    width: fit-content;
+    height: 100%;
+    /* use (margin) for control margin */
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif ;
+    font-size: 40px;
+    /* use (font-style) for control font style */
+    font-style:italic;
+    /* use (font-variant) for control letters upper or lower  */
+    font-variant: small-caps;
+    font-weight:900;
+}
+#h8h{
+    border: 2px red solid;
+    background-color: aqua;
+    width: fit-content;
+    height: 100%;
+    /* use (font) : style , variant , weight , size/line-height , family  */
+    font: italic small-caps 900 40px 'segoe UI'  ;
+}
+#h7h{
+    border: 2px red solid;
+    background-color: aqua;
+    width: fit-content;
+    height: 100%;
+}
+#h6h{
+    border: 2px red solid;
+    background-color: aqua;
+    width: fit-content;
+    height: 100%;
+}
+#h2h{
+    border: 2px red solid;
+    background-color: aqua;
+    width: max-content;
+    height: 100%;
+    /* use (letter-spacing) for control letter spacing */
+    letter-spacing: 0px;
+    /* use (word-spacing) for control word spacing */
+    word-spacing: 10px;
+}
+#h3h{
+    border: 2px red solid;
+    background-color: aqua;
+    width: min-content;
+    height: 100%;
+     /* use (line-height) for control line height */
+    line-height: 100px;
+}
+#p2{
+    /* use (color) for coloring text */
+color: rgb(0, 143, 19);
+color: aqua;
+color: blueviolet;
+border: solid 10px red;
+ width: 160px; 
+ height: 100px;
+ /* use (padding) for control padding */
+  padding-left: 100px;
+  margin: 100px;
+}
+p , h1{
+color: red;
+/* use (font-size) for control font size */
+font-size: 50px;
+/* use (font-weight) for control font weight */
+font-weight: 800;
+} 
+p.p1{color: aqua;}
+h1#p2{
+    color: rgb(38, 0, 255);
+    ;
+}
+div p{color: blueviolet;}
+div p strong{color: rgb(255, 0, 76);
+    border: solid 10px red;
+    padding: 10px 100px 100px 10px;}
+div h1  strong{color: rgb(123, 255, 0);
+    border-bottom: solid 10px red;
+    /* padding: top 10px right 10px bottom 10px lift 10px */
+padding: 10px 100px 100px 10px;}
+div ul li {
+    color: aqua;
+    font-size: 50px;
+    /* use (list-style-type) for control list type */
+    list-style-type: circle;
+    background-color: bisque;
+    /* use (list-style-position) for control list position */
+    list-style-position: inside;
+    /* use (list-style-image) for put img in list */
+    list-style-image: url(ALSHP7.png);
+    /* use (list-style) for control list style : type position img */
+    list-style: circle inside url(ALSHP7.png);
+}
+.do .vo #li1 {
+    color: blueviolet;
+}
+#d2{
+    height: 200px;
+    background-color: blue;
+    width: 30%;
+    margin:auto;}
+#d9{
+    border: 4px dotted red;
+    height: 2000px;
+    
+    background-color: rgb(255, 255, 255);
+     /* use ( background-image) for put img in background */
+    background-image: url(ALSHP7.png);
+     /* use (background-repeat) for control background repeat */
+    background-repeat: no-repeat;
+     /* use (background-attachment) for control img like fixed img */
+    background-attachment:fixed;
+    /* use (background-position) for move img : x , y or write to move */
+    background-position: center ;
+    /* use (background-size) for control size img : weight , height */
+    background-size:cover;
+     /* use (background-origin) for control start background like in padding or border */
+    background-origin:padding-box;
+    
+    }
+#d10{
+    border: 4px dotted red;
+    height: 2000px;
+    /* use (background) for control background : color , img , repeat , position/size , origin  */
+    background: white url(ALSHP7.png) no-repeat center/cover border-box ;
+    
+    
+    }
+#d11{
+    border: 4px dotted red;
+    height: 600px;
+    background-image: linear-gradient(to bottom  ,red , transparent);
+    
+    
+    }
+#d12{
+    border: 4px dotted red;
+    height: 600px;
+    background-image: radial-gradient( circle 400px at left top,red , rgb(251, 255, 0) )
+    
+    }
+#d3{
+    height: 200px;
+    background-color: rgb(94, 255, 0);
+    width: 30%;
+    margin:auto;}
+#d4{
+    background-color: blue;
+     /* use (max-width) for control max width */
+    max-width: 700px;
+    }
+#d5{
+    background-color: rgb(94, 255, 0);
+     /* use (min-width) for control min width */
+    min-width: 700px;
+}
+#d6{
+    background-color: rgb(255, 0, 234);
+     /* use (max-height) for control max height */
+    max-height: 100px;
+    }
+#d7{
+    background-color: rgb(255, 208, 0);
+    /* use (min-height) for control min height */
+    min-height: 100px;
+}
+#d30{
+    height: 300px;
+    background-color: rgb(255, 0, 0);
+    width: 300px;
+    border-radius: 150px;
+    /* use (box-shadow) same text shadow but to boxes : w, h, blur, color ,publish, in or out   */
+    box-shadow: 10px 10px 10px 50px green inset;
+}
+#p1p{
+    width: 200px;
+    background-color: rgb(255, 251, 0);
+    white-space: normal;
+    /* use (word-wrap) for break word */
+    word-wrap: break-word;
+}
+#p2p{
+    width: 100px;
+    background-color: rgb(255, 251, 0);
+    /* use (white-space) for control space in text */
+    white-space: pre-line;
+}
+.dp{
+    background-color: rgb(255, 251, 0);
+}
+.red{
+    background-color: red;
+    width: 50px;
+    height: 50px;
+}
+.green{
+    background-color: rgb(0, 255, 0);
+    width: 50px;
+    height: 50px;
+}
+.blue{
+    background-color: blue;
+    width: 50px;
+    height: 50px;
+}
+.float{
+    /* use (float) to float anything */
+float: left;
+
+}
+/* use (clear) for make hidden wall */
+.clear{
+    clear: both;
+}
+.a7{
+    height: 200px;
+    width: 200px;
+    background-color: yellow;
+    border: 5px dotted black;
+    /* use (overflow) to focus content and make scroll in big content or paragraph outside div  */
+    overflow-x: hidden;
+}
+   
+.a8{
+    height: 200px;
+    width: 200px;
+    background-color: yellow;
+    border: 5px dotted black;
+    overflow-x: hidden;
+}
+.pdd{
+background-color: skyblue;
+height: 1500px;
+width: 200px;
+padding: 10px;
+
+}
+.pdd div{
+    height: 50px;
+    
+}
+.one{
+background-color: tomato;
+}
+.two{
+    color: white;
+background-image: linear-gradient(to top, black, rgb(156, 150, 150));
+/* use (position) for control position like fixed or sticky or absolute
+and write
+top:
+bottom:
+right:
+left: */
+position: fixed;
+bottom: 0;
+right: 0;
+
+
+}
+.three{
+background-color: darkviolet;
+position: sticky;
+top: 40px;;
+}
+.x5 ,.on,.tw,.thre{
+    width: 100px;
+    height: 50px;
+    position: absolute;
+    
+  
+  }
+  .on{
+  background-color: rgb(255, 0, 0);
+  /* use (z-index) for control lairs */
+  z-index: 3;
+  
+  }
+  .tw{
+  background-color:rgb(0, 255, 21);
+  z-index: 2;
+  top: 20px;
+  left: 20px;
+  }
+  .thre{
+    background-color: rgb(38, 0, 255);
+    
+    top: 30px;
+    left: 30px;
+  }
+  table{
+    width: 100%;
+    /* use (border-spacing) for control border spacing  */
+    border-spacing: 3px;
+  }
+  th{
+    background-color: aqua;
+    height: 40px;
+    border: 4px solid blueviolet;
+  }
+  td{
+    background-color: rgba(0, 0, 255, 0.336);
+    height: 40px;
+    text-align: center;
+    /* use (vertical-align) for control text in table like top or bottom */
+    vertical-align: bottom;
+    border: 4px solid red;
+  }

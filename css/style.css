@@ -1,0 +1,254 @@
+*{
+    overflow-x: hidden;
+}
+.pg1{
+    height: 945px;
+    width: 1920px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url(https://d2w1ef2ao9g8r9.cloudfront.net/otl-images/_1600x847_crop_center-center_82_line/open-a-bakery-header.jpg)
+}
+nav{
+    background-color: rgb(39, 38, 38);
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 25px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+}
+.logo{
+    font-size: 40px;
+    text-decoration: none;
+    color: aliceblue;
+    padding-left: 20px;
+    letter-spacing: 1px;
+}
+ul{
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+    width:30% ;
+    padding-right: 20px;
+}  
+li a{
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.768);
+}
+li a:hover{
+    color: rgb(254, 254, 255);
+}
+.content{
+    height: 945px;
+    width: 1920px;
+    display: flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction: column;
+}
+.text p{
+    color: rgb(255, 254, 255);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.p1{
+    font-size: 30px;
+    font-weight: bolder;
+}
+.head{
+    font-size: 60px;
+    font-weight: bolder;
+    font-family: sans-serif;
+}
+.content button{
+    text-decoration: none;
+    font-family: sans-serif;
+    padding: 5px;
+    font-weight: bolder;
+    color: black;
+    border-radius: 10px;
+    background-color: rgb(246, 190, 86);
+}
+.content button a{
+    text-decoration: none;
+    color: rgb(24, 22, 22);
+    font-weight: bolder;
+}
+.content button:hover{
+    transition: 0.3s;
+    background-color: rgb(255, 255, 255);
+}
+.pg2{
+    height: 830px;
+    width: 1920px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+    font-family: sans-serif;
+    background-color: rgb(172, 141, 100);
+}
+.pg2 img{
+    height: 800px;
+    width: 750px;
+    border-radius: 20px;
+}
+.pg2 .content2{
+    width: 1100px;
+}
+.icon{
+    line-height: 100px;
+}
+.text2{
+    width: 800px;
+    letter-spacing: 1px;
+}
+.p2{
+    font-size: 50px;
+    font-weight: 600;
+}
+.p3{
+    font-size: 20px;
+    color: rgb(248, 235, 213);
+}
+.p4{
+    font-size: 20px;
+    color: rgb(248, 235, 213);
+}
+.pg3{
+    height: 830px;
+    width: 1920px;
+    display: flex;
+    justify-content: space-around;
+    padding: 30px;
+    font-family: sans-serif;
+    background-color: rgb(172, 141, 100);
+}
+.text3{
+    width: 900px;
+}
+.p5{
+    font-size: 50px;
+    font-weight: 600;
+}
+.p6{
+    font-size: 20px;
+    color: rgb(248, 235, 213);
+}
+.pg3 img{
+    height: 800px;
+    width: 750px;
+    border-radius: 20px;
+}
+.pg4{
+    height: 830px;
+    width: 1920px;
+    background-color: rgb(172, 141, 100);
+}
+.head2{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    letter-spacing: 1px;
+}
+.p7{
+    font-size: 40px;
+    font-weight: bold;
+}
+.pg4 .img4{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.pg4 img{
+    height: 400px;
+    width: 600px;
+    border-radius: 20px;
+}
+.pg4 .head3{
+    width: 1880px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    font-size: x-large;
+    font-weight: bold;
+}
+.pg4 .head4{
+    width: 1880px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    font-size:medium;
+    color:  rgb(248, 235, 213);
+}
+.img6{
+    overflow: hidden;
+    width: 500px;
+    height: 750px;
+    padding-right:350px ;
+}
+.pg6{
+    height: 830px;
+    width: 1920px;
+    padding: 30px;
+    font-family: sans-serif;
+    background-image: linear-gradient(rgb(99, 87, 72)40%,rgb(51, 50, 48) );
+}
+.content6{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color:  rgb(141, 134, 123);
+}
+.text5{
+    width: 200px;
+}
+.text11{
+    letter-spacing: 1px;
+    width: 1850px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: aliceblue;
+    font-size: x-large;
+}
+.text6{
+    line-height: 30px;
+}
+.text8{
+    line-height: 40px;
+}
+.logo5{
+    height: 400px;
+    width: 1800px;
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    color: rgb(255, 255, 255);
+    font-family: serif;
+    font-size: 70px;
+    letter-spacing: 2px;
+}
+.p15{
+    width: 1800px;
+    text-align: center;
+    color:  rgb(141, 134, 123);
+}
+.icon3{
+    display: flex;
+    justify-content: center;
+    letter-spacing: 100px;
+    color: rgb(255, 255, 255);
+    font-size: x-large;
+}
+
+
+
+
+
+
